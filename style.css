@@ -1,0 +1,13 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+  background: #0b0b0d;
+  color: #f2efe8;
+}
+header { border-bottom: 1px solid #a8b6c4; margin-bottom: 2rem; }
+h1 { color: #8fad96; }
+a { color: #c4b49a; }
+footer { margin-top: 3rem; font-size: 0.9rem; color: #a8b6c4; }
